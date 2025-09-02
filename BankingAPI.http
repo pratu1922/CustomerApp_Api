@@ -1,0 +1,6 @@
+@BankingAPI_HostAddress = http://192.168.1.10:103/api
+
+GET {{BankingAPI_HostAddress}}/home/
+Accept: application/json
+
+###
