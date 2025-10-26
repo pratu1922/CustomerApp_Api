@@ -1,0 +1,20 @@
+Use below command to clone the repo into your local
+git clone https://github.com/pratu1922/CustomerApp_Api.git
+
+The project is cloned here now navigate to the project file folder for that use below command
+cd CustomerApp_Api
+
+After the changes use below command to check the status
+git status
+
+To add the file into staging area use below command
+git add <filename>
+
+Incase you want to add all files into staging area use below command
+git add .
+
+To commit the changes in local repo use below command
+git commit -m "<commit message>"
+
+After commiting the changes into local repo need to push it in remote for that use below command
+git push origin <branch_name> here you are dealing with main branch
